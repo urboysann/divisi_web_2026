@@ -1,0 +1,200 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #111;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Styling untuk Navbar Section */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #111;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #e60073;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff; 
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #e60073;
+}
+
+.btn {
+    background-color: #e60073;
+    padding: 10px 24px;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ff1a8c;
+    box-shadow: 0 0 15px rgba(230, 0, 115, 0.4);
+}
+
+/* Styling Untuk Hero Sectionnya */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8% 120px; 
+    min-height: 80vh;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text .welcome {
+    letter-spacing: 3px;
+    font-size: 14px;
+    color: #bbb;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: clamp(32px, 5vw, 48px); 
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #e60073;
+}
+
+.hero-text .desc {
+    color: #ccc;
+    line-height: 1.8;
+    max-width: 500px;
+    font-size: 16px;
+}
+
+.social-skill {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.social-skill p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+}
+
+.icons a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.icons a:hover i {
+    transform: translateY(-5px);
+    color: #e60073;
+}
+
+.hero-img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-img img {
+    width: 100%;
+    max-width: 400px; 
+    height: auto;
+    filter: drop-shadow(0 0 20px rgba(230, 0, 115, 0.2)); 
+}
+
+/* MODE RESPONSIVE CUY */
+
+/* Tampilan Tablet */
+@media (max-width: 992px) {
+    .navbar {
+        padding: 20px 5%;
+    }
+    
+    .hero {
+        flex-direction: column-reverse; 
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .hero-text {
+        max-width: 100%;
+        margin-top: 40px;
+    }
+
+    .hero-text .desc {
+        margin: 0 auto;
+    }
+
+    .hero-img {
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .social-skill {
+        justify-content: center;
+        gap: 30px;
+    }
+}
+
+/* Tampilan Mobile */
+@media (max-width: 600px) {
+    .nav-links {
+        display: none; 
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .social-skill {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .hero-img img {
+        max-width: 250px; 
+    }
+}

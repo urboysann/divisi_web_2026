@@ -1,0 +1,36 @@
+body{
+    /* CTRL + / = BUAT KOMEN */
+    /* Background color = untuk menambahkan warna pada tampilan web */
+    /* background-color: lightblue; */
+
+    /* Background image = untuk menambahkan gambar */
+    /* background-image: url("logo_ukm.png"); */
+
+    /* Background repeat : repeat, repeat x/y, no repeat, space, round */
+    /* background-repeat: no-repeat; */
+
+    /* Background size : untuk mengatur ukuran gambar/foto */
+    /* Value / nilainya : auto, contain, cover, px(piksel) / persen */
+    /* background-size: 10%; */
+
+    /* Background position = mengatur posisi gambar*/
+    /* background-position: 50px 100px; */
+
+    /* Height -> vh (viewport height)*/
+    /* height: 100vh;   */
+}
+
+/* TAG SELECTOR */
+p{
+    color: blue;
+}
+
+/* CLASS SELECTOR */
+.judul{
+    font-size: 20px;
+}
+
+/* ID SELECTOR */
+#kampus{
+    color: green;
+}

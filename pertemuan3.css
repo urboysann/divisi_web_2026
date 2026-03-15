@@ -1,0 +1,22 @@
+p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: lighter;
+    color: hsla(120, 75%, 39%, 0.7);
+    text-align: justify
+}
+
+h1 {
+    font-weight: lighter;
+    color: rgb(233, 228, 244);
+    text-align: end;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    background-color: white;
+}

@@ -1,0 +1,68 @@
+body{
+    /* font-size: 16px;
+    height: 1000px;
+    width: 1000px; */
+
+    /* Mobile */
+    /* background-color: aqua; */
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item{
+    background-color: yellowgreen;
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+/* ukuran tablet coy */
+@media(min-width: 768px){
+    .container{
+        /* Supaya jadi baris ketika di tampilan tablet dan desktop */
+        flex-direction: row;
+    }
+    .item{
+        background-color: lightblue;
+    }
+}
+
+/* Ukuran desktop / leptop coy */
+/* @media(min-width: 1024px){
+    body{background-color: goldenrod;}
+} */
+
+.persen{
+    width: 30%;
+    background-color: aqua;
+    margin-bottom: 10px; 
+}
+
+.em{
+    /* 2 kali lebih besar dari font parent */
+    /* Default : 12 px = 1em */
+    font-size: 2em;
+}
+
+.rem{
+    /* 2 kali lebih besar dari font root */
+    /* Default dari html : 16px = 1rem */
+    font-size: 2rem;
+}
+
+.vw{
+    /* 50 persen dari lebar layar (1000px) */
+    width: 50vw;
+    background-color: aqua;
+    margin-bottom: 50px;
+}
+
+.vh{
+    /* 20 persen dari tinggi layar (1000px) */
+    height: 20vh;
+    background-color: greenyellow;
+}
